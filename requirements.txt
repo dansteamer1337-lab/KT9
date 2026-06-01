@@ -1,0 +1,7 @@
+selenium
+webdriver-manager
+Appium-Python-Client
+pytest
+pytest-html
+Pillow
+requests
